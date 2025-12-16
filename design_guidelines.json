@@ -1,0 +1,152 @@
+{
+  "typography": {
+    "font_family": {
+      "primary": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "secondary": "SF Mono, Menlo, Monaco, monospace",
+      "fallback": "system-ui, sans-serif"
+    },
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "usage": {
+      "headings": "Inter, weight 600/700, tracking-tight",
+      "body": "Inter, weight 400/500, leading-relaxed",
+      "data_display": "SF Mono, weight 400, tracking-normal",
+      "status_labels": "Inter, weight 600, uppercase, tracking-wide, text-xs"
+    }
+  },
+  "colors": {
+    "theme": "light",
+    "palette": {
+      "background": {
+        "default": "#ffffff",
+        "surface": "#f8fafc",
+        "surface_hover": "#f1f5f9",
+        "overlay": "rgba(15, 23, 42, 0.5)"
+      },
+      "text": {
+        "primary": "#0f172a",
+        "secondary": "#475569",
+        "muted": "#94a3b8",
+        "inverse": "#ffffff"
+      },
+      "border": {
+        "default": "#e2e8f0",
+        "subtle": "#f1f5f9",
+        "active": "#cbd5e1"
+      },
+      "brand": {
+        "primary": "#2563eb",
+        "primary_hover": "#1d4ed8",
+        "secondary": "#64748b"
+      },
+      "status": {
+        "queued": {
+          "bg": "#eef2ff",
+          "text": "#4f46e5",
+          "border": "#c7d2fe"
+        },
+        "processing": {
+          "bg": "#fef3c7",
+          "text": "#d97706",
+          "border": "#fde68a"
+        },
+        "completed": {
+          "bg": "#d1fae5",
+          "text": "#059669",
+          "border": "#a7f3d0"
+        },
+        "failed": {
+          "bg": "#fee2e2",
+          "text": "#dc2626",
+          "border": "#fecaca"
+        }
+      }
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "card": "0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06)",
+      "card_hover": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)",
+      "dropdown": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)",
+      "button": "0 1px 2px 0 rgba(0, 0, 0, 0.05)"
+    },
+    "borders": {
+      "card": "1px solid #e2e8f0",
+      "divider": "1px solid #f1f5f9",
+      "focus_ring": "2px solid #2563eb"
+    },
+    "radius": {
+      "card": "0.75rem",
+      "button": "0.5rem",
+      "input": "0.5rem",
+      "pill": "9999px"
+    }
+  },
+  "layout": {
+    "grid_system": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "card_list": "grid grid-cols-1 gap-4",
+      "detail_view": "grid grid-cols-1 lg:grid-cols-3 gap-8"
+    },
+    "spacing": {
+      "page_padding": "p-6 md:p-8 lg:p-12",
+      "card_padding": "p-6",
+      "section_gap": "gap-8"
+    },
+    "containers": {
+      "max_width": "max-w-7xl mx-auto"
+    }
+  },
+  "components": {
+    "Button": {
+      "base": "inline-flex items-center justify-center rounded-lg text-sm font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50",
+      "variants": {
+        "default": "bg-blue-600 text-white hover:bg-blue-700 shadow-sm",
+        "secondary": "bg-white text-slate-700 hover:bg-slate-50 border border-slate-300 shadow-sm",
+        "ghost": "hover:bg-slate-100 text-slate-700",
+        "destructive": "bg-red-600 text-white hover:bg-red-700 shadow-sm"
+      }
+    },
+    "Card": {
+      "base": "rounded-xl border border-slate-200 bg-white shadow-sm",
+      "header": "flex flex-col space-y-1.5 p-6",
+      "content": "p-6 pt-0"
+    },
+    "Input": {
+      "base": "flex h-10 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "StatusPill": {
+      "base": "inline-flex items-center rounded-full px-2.5 py-1 text-xs font-semibold transition-colors border"
+    },
+    "UploadZone": {
+      "base": "border-2 border-dashed border-slate-300 rounded-xl p-12 text-center hover:border-blue-500 hover:bg-blue-50/50 transition-all cursor-pointer group bg-white",
+      "active": "border-blue-500 bg-blue-50"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use 'Inter' for all UI text and 'SF Mono' for IDs, file paths, and monospace data.",
+    "Implement clean white backgrounds with soft shadows for depth.",
+    "Use the defined status colors consistently - muted pastel backgrounds with saturated text.",
+    "Ensure the 'Upload Zone' has soft blue hover states and dashed border.",
+    "Use 'lucide-react' for icons. Keep them simple and consistent.",
+    "Add subtle shadows to cards for elevation, not heavy drop shadows.",
+    "Keep backgrounds white/very light gray. Use color purposefully for status and actions.",
+    "Add 'data-testid' to all interactive elements."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Keep backgrounds neutral - white or very light gray only.",
+    "Use color purposefully for status, actions, and interactive elements.",
+    "Soft shadows for depth, not heavy drop shadows.",
+    "High contrast text for readability (dark text on light backgrounds).",
+    "Rounded corners should be 8-12px max, not overly rounded.",
+    "Status colors should use muted/pastel backgrounds with saturated text.",
+    "Generous whitespace for breathing room.",
+    "Border colors should be soft gray (#e2e8f0).",
+    "Hover states should subtly darken or add shadow.",
+    "Use 'sonner' for toasts."
+  ]
+}
